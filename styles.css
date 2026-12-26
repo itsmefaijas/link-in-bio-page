@@ -1,0 +1,17 @@
+*{box-sizing:border-box}html,body{margin:0}body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans Arabic",sans-serif;min-height:100vh;display:flex;flex-direction:column;align-items:center;padding:2rem 1rem;color:var(--fg);background:var(--bg)}
+.t-sea{--bg:linear-gradient(170deg,#1E9FE6,#0B1F33);--fg:#fff;--btn:rgba(255,255,255,.14);--bd:rgba(255,255,255,.35)}
+.t-sand{--bg:linear-gradient(170deg,#f6e7c8,#d4a15a);--fg:#3b2a14;--btn:rgba(255,255,255,.55);--bd:rgba(59,42,20,.25)}
+.t-night{--bg:#0d1117;--fg:#e6edf3;--btn:#161b22;--bd:#30363d}
+.t-rose{--bg:linear-gradient(170deg,#fde2e4,#f4a6b8);--fg:#4a1424;--btn:rgba(255,255,255,.6);--bd:rgba(74,20,36,.2)}
+.t-mint{--bg:linear-gradient(170deg,#d8f3dc,#74c69d);--fg:#1b4332;--btn:rgba(255,255,255,.6);--bd:rgba(27,67,50,.2)}
+main{width:min(30rem,100%);text-align:center}
+.avatar{width:6rem;height:6rem;border-radius:50%;margin:0 auto .8rem;background:var(--btn);border:2px solid var(--bd);display:flex;align-items:center;justify-content:center;font-size:2.4rem;font-weight:800;overflow:hidden}.avatar img{width:100%;height:100%;object-fit:cover}
+h1{margin:.2rem 0;font-size:1.6rem}.bio{opacity:.9;margin:.3rem 0 1.2rem;line-height:1.5}
+.links{list-style:none;padding:0;margin:0;display:grid;gap:.7rem}
+.lnk{display:flex;align-items:center;gap:.7rem;padding:.9rem 1.1rem;border-radius:.9rem;background:var(--btn);border:1px solid var(--bd);color:var(--fg);text-decoration:none;font-weight:600;transition:transform .15s}
+.lnk:hover,.lnk:focus{transform:translateY(-2px)}.lnk span:last-child{flex:1;text-align:center}.ic{font-size:1.2rem}
+.top{display:flex;justify-content:flex-end;gap:.4rem;width:min(30rem,100%);margin-bottom:.6rem}
+.top button,.top select,#ed button{background:var(--btn);color:var(--fg);border:1px solid var(--bd);border-radius:.5rem;padding:.35rem .7rem;font:inherit}
+#err{background:#fde2e4;color:#8a1f2b;border-radius:.6rem;padding:.6rem;margin:.8rem 0}
+footer{margin-top:2rem;font-size:.8rem;opacity:.75}footer a{color:inherit}
+#ed{width:min(40rem,100%);margin-top:2rem;text-align:start}#ed textarea{width:100%;min-height:18rem;font-family:ui-monospace,Menlo,monospace;font-size:.85rem;border-radius:.6rem;padding:.6rem}

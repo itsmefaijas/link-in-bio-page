@@ -1,0 +1,1 @@
+{ "name": "link-in-bio-page", "version": "1.0.0", "private": true, "description": "Bilingual link-in-bio page template with themes and a live editor", "scripts": { "test": "node --test" }, "author": "Faijas Thacharakkal", "license": "MIT" }

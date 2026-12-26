@@ -1,0 +1,12 @@
+{
+  "name": { "en": "Najma Sea Kitchen", "ar": "مطبخ نجمة البحر" },
+  "bio": { "en": "Fresh fish and Omani home cooking. Sample page: edit links.json to make it yours.", "ar": "سمك طازج وطبخ عُماني بيتي. صفحة تجريبية: عدّل links.json لتصبح صفحتك." },
+  "theme": "sea",
+  "links": [
+    { "type": "whatsapp", "phone": "96800000000", "text": "Hello, I would like to order", "label": { "en": "Order on WhatsApp", "ar": "اطلب عبر واتساب" } },
+    { "type": "menu", "url": "https://example.com/menu", "label": { "en": "See the menu", "ar": "شاهد القائمة" } },
+    { "type": "instagram", "url": "https://www.instagram.com/", "label": { "en": "Instagram", "ar": "إنستغرام" } },
+    { "type": "maps", "url": "https://maps.google.com/?q=Muscat", "label": { "en": "Find us", "ar": "موقعنا" } },
+    { "type": "website", "url": "https://example.com", "label": { "en": "Website", "ar": "الموقع" } }
+  ]
+}
