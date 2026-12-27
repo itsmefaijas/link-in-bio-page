@@ -15,8 +15,11 @@
 <body class="t-sea">
 <div class="top"><button type="button" id="lang" hidden>عربي</button><select id="theme" aria-label="Theme" hidden></select></div>
 <main id="page" aria-live="polite"></main>
+<div class="acts"><button type="button" id="share">Share this page</button><button type="button" id="vcf" hidden>Save contact</button></div><p id="amsg" class="amsg" aria-live="polite"></p>
 <div id="err" role="alert" hidden></div>
-<section id="ed" hidden><h2>Edit your page</h2><p>Change the JSON below and watch the page update. When you are happy, download it and replace <code>links.json</code> in your repository.</p><textarea id="json" spellcheck="false" aria-label="links.json"></textarea><p><button type="button" id="dl">Download links.json</button></p></section>
+<section id="ed" hidden><h2>Edit your page</h2><p>Change the JSON below and watch the page update. When you are happy, download it and replace <code>links.json</code> in your repository.</p><h3>Buttons</h3><ul id="items" class="items"></ul>
+<form id="addf" class="addf"><select id="aType" aria-label="Button type"></select><input id="aEn" placeholder="Label (English)" aria-label="Label in English"><input id="aAr" placeholder="الاسم بالعربي" dir="rtl" aria-label="Label in Arabic"><input id="aVal" placeholder="https://… or phone number" aria-label="Address or phone"><label><input id="aIcon" type="checkbox"> small icon at the top</label><button type="submit">Add button</button></form>
+<h3>All settings (JSON)</h3><textarea id="json" spellcheck="false" aria-label="links.json"></textarea><p><button type="button" id="dl">Download links.json</button></p></section>
 <footer>Made with <a href="https://github.com/itsmefaijas/link-in-bio-page">link-in-bio-page</a> · <a href="#edit" id="editLink">Edit</a> · <a href="https://github.com/itsmefaijas">More projects</a></footer>
 <script src="bio.js"></script><script src="app.js"></script>
 </body></html>

@@ -1,12 +1,147 @@
 {
-  "name": { "en": "Najma Sea Kitchen", "ar": "مطبخ نجمة البحر" },
-  "bio": { "en": "Fresh fish and Omani home cooking. Sample page: edit links.json to make it yours.", "ar": "سمك طازج وطبخ عُماني بيتي. صفحة تجريبية: عدّل links.json لتصبح صفحتك." },
+  "name": {
+    "en": "Najma Sea Kitchen",
+    "ar": "مطبخ نجمة البحر"
+  },
+  "bio": {
+    "en": "Fresh fish and Omani home cooking. Sample page: edit links.json to make it yours.",
+    "ar": "سمك طازج وطبخ عُماني بيتي. صفحة تجريبية: عدّل links.json لتصبح صفحتك."
+  },
   "theme": "sea",
   "links": [
-    { "type": "whatsapp", "phone": "96800000000", "text": "Hello, I would like to order", "label": { "en": "Order on WhatsApp", "ar": "اطلب عبر واتساب" } },
-    { "type": "menu", "url": "https://example.com/menu", "label": { "en": "See the menu", "ar": "شاهد القائمة" } },
-    { "type": "instagram", "url": "https://www.instagram.com/", "label": { "en": "Instagram", "ar": "إنستغرام" } },
-    { "type": "maps", "url": "https://maps.google.com/?q=Muscat", "label": { "en": "Find us", "ar": "موقعنا" } },
-    { "type": "website", "url": "https://example.com", "label": { "en": "Website", "ar": "الموقع" } }
-  ]
+    {
+      "type": "header",
+      "label": {
+        "en": "Order",
+        "ar": "اطلب"
+      }
+    },
+    {
+      "type": "whatsapp",
+      "phone": "96800000000",
+      "text": "Hello, I would like to order",
+      "label": {
+        "en": "Order on WhatsApp",
+        "ar": "اطلب عبر واتساب"
+      },
+      "featured": true
+    },
+    {
+      "type": "menu",
+      "url": "https://example.com/menu",
+      "label": {
+        "en": "See the menu",
+        "ar": "شاهد القائمة"
+      }
+    },
+    {
+      "type": "delivery",
+      "url": "https://example.com/delivery",
+      "label": {
+        "en": "Delivery app",
+        "ar": "تطبيق التوصيل"
+      },
+      "badge": {
+        "en": "New",
+        "ar": "جديد"
+      }
+    },
+    {
+      "type": "header",
+      "label": {
+        "en": "Visit us",
+        "ar": "زورونا"
+      }
+    },
+    {
+      "type": "maps",
+      "url": "https://maps.google.com/?q=Muscat",
+      "label": {
+        "en": "Find us",
+        "ar": "موقعنا"
+      }
+    },
+    {
+      "type": "review",
+      "url": "https://example.com/review",
+      "label": {
+        "en": "Leave a review",
+        "ar": "اكتب تقييمًا"
+      }
+    },
+    {
+      "type": "website",
+      "url": "https://example.com",
+      "label": {
+        "en": "Website",
+        "ar": "الموقع"
+      }
+    },
+    {
+      "type": "instagram",
+      "url": "https://www.instagram.com/",
+      "label": {
+        "en": "Instagram",
+        "ar": "إنستغرام"
+      },
+      "icon": true
+    },
+    {
+      "type": "tiktok",
+      "url": "https://www.tiktok.com/",
+      "label": {
+        "en": "TikTok",
+        "ar": "تيك توك"
+      },
+      "icon": true
+    }
+  ],
+  "style": "rounded",
+  "hours": {
+    "tz": "Asia/Muscat",
+    "days": {
+      "0": [
+        [
+          "12:00",
+          "23:00"
+        ]
+      ],
+      "1": [
+        [
+          "12:00",
+          "23:00"
+        ]
+      ],
+      "2": [
+        [
+          "12:00",
+          "23:00"
+        ]
+      ],
+      "3": [
+        [
+          "12:00",
+          "23:00"
+        ]
+      ],
+      "4": [
+        [
+          "12:00",
+          "00:30"
+        ]
+      ],
+      "5": [
+        [
+          "13:00",
+          "00:30"
+        ]
+      ],
+      "6": [
+        [
+          "12:00",
+          "23:00"
+        ]
+      ]
+    }
+  }
 }
