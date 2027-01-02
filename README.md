@@ -51,4 +51,4 @@ Serve the folder (for example `npx serve`) so `links.json` can load. Tests: `nod
 
 ## License
 
-MIT © Faijas Thacharakkal
+MIT © Faijas · AutoTechServe
